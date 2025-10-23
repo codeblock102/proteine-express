@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proteine Express — Commande maintenant</title>
+    <meta name="description" content="Repas rapides, savoureux et protéinés. Commande maintenant." />
+    <meta name="theme-color" content="#e30613" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar-inner">
+          <nav class="regions" aria-label="Régions">
+            <a href="#" class="region is-active">Québec</a>
+            <a href="#" class="region">Ontario</a>
+            <a href="#" class="region">Alberta</a>
+            <a href="#" class="region">YUL</a>
+          </nav>
+          <div class="topbar-actions">
+            <button class="link" id="btn-manage-cookies" data-i18n="manageCookies">Gérer les cookies</button>
+            <div class="lang-switch" role="group" aria-label="Langue">
+              <button class="lang is-active" data-lang="fr">FR</button>
+              <button class="lang" data-lang="en">EN</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="Proteine Express">
+          <span class="brand-mark" aria-hidden="true">PX</span>
+          <span class="brand-name">Proteine Express</span>
+        </a>
+        <nav aria-label="Principal">
+          <ul class="nav">
+            <li><a href="#menu" data-i18n="menu">Menu</a></li>
+            <li><a href="#nutrition" data-i18n="nutrition">Nutrition</a></li>
+            <li><a href="#community" data-i18n="community">Communauté</a></li>
+            <li><a href="#locator" data-i18n="locator">Localisateur</a></li>
+            <li><a href="#careers" data-i18n="careers">Carrières</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--primary header-cta" href="#order" data-i18n="orderNow">Commander</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero hero--video" aria-label="Hero">
+        <video class="hero-video" autoplay loop muted playsinline poster="https://images.unsplash.com/photo-1579871494447-9811CFb5d668?q=80&w=1200&auto=format&fit=crop">
+          <source src="https://cdn.coverr.co/videos/coverr-a-chef-prepares-a-bowl-of-ramen-2713/1080p.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="container hero-inner">
+          <h1 class="hero-title"><span data-i18n="try">ESSAIE NOTRE</span><br /><span data-i18n="calc">CALCULATRICE</span><br /><span data-i18n="nutri">NUTRITIONNELLE</span></h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">Commandes rapides et délicieuses. Repas équilibrés, haute protéine.</p>
+          <div class="hero-ctas">
+            <a class="btn btn--primary btn--xl" href="#order" data-i18n="orderNow">Commander</a>
+            <a class="btn btn--ghost btn--xl" href="#menu" data-i18n="exploreMenu">Explore notre menu</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- TILES -->
+      <section class="tiles" aria-label="Sections">
+        <div class="container tiles-grid">
+          <a class="tile" href="#calc">
+            <div class="tile-body">
+              <h3 data-i18n="tileCalc">Calculatrice nutritionnelle</h3>
+              <span class="tile-link" data-i18n="learnMore">En savoir plus</span>
+            </div>
+          </a>
+          <a class="tile" href="#club">
+            <div class="tile-body">
+              <h3 data-i18n="tileClub">Rouge Club</h3>
+              <span class="tile-link" data-i18n="getOffers">Obtiens des offres exclusives</span>
+            </div>
+          </a>
+          <a class="tile" href="#concept">
+            <div class="tile-body">
+              <h3 data-i18n="tileConcept">Découvre le concept</h3>
+              <span class="tile-link" data-i18n="learnMore">En savoir plus</span>
+            </div>
+          </a>
+          <a class="tile" href="#careers">
+            <div class="tile-body">
+              <h3 data-i18n="tileCareers">Joins-toi à notre équipe</h3>
+              <span class="tile-link" data-i18n="applyNow">Postuler</span>
+            </div>
+          </a>
+          <a class="tile" href="#locator">
+            <div class="tile-body">
+              <h3 data-i18n="tileLocator">Trouve un resto près de chez toi</h3>
+              <span class="tile-link" data-i18n="discoverNetwork">Découvre notre réseau</span>
+            </div>
+          </a>
+          <a class="tile" href="#franchise">
+            <div class="tile-body">
+              <h3 data-i18n="tileFranchise">Devenir franchisé</h3>
+              <span class="tile-link" data-i18n="seizeOpportunity">Saisis l'opportunité</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- LOCATOR CALLOUT -->
+      <section id="locator" class="callout" aria-label="Localisateur">
+        <div class="container callout-inner">
+          <h2 data-i18n="findRestaurant">TROUVE UN RESTO PRÈS DE CHEZ TOI</h2>
+          <a class="btn btn--primary btn--lg" href="#" data-i18n="discoverNetwork">Découvre notre réseau</a>
+        </div>
+      </section>
+
+      <!-- MENU PREVIEW -->
+      <section id="menu" class="menu-preview" aria-label="Menu">
+        <div class="container">
+          <h2 class="section-title" data-i18n="exploreMenu">EXPLORE NOTRE MENU</h2>
+          <div class="menu-cards">
+            <article class="menu-card">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=800&auto=format&fit=crop" alt="Bol protéiné" />
+              <h3>Bol Protéiné</h3>
+            </article>
+            <article class="menu-card">
+              <img src="https://images.unsplash.com/photo-1626074353765-517a681e43be?q=80&w=800&auto=format&fit=crop" alt="Poulet" />
+              <h3>Poulet</h3>
+            </article>
+            <article class="menu-card">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=800&auto=format&fit=crop" alt="Végé" />
+              <h3>Végé</h3>
+            </article>
+            <article class="menu-card">
+              <img src="https://images.unsplash.com/photo-1567684014762-b8a5942a22f3?q=80&w=800&auto=format&fit=crop" alt="Desserts" />
+              <h3>Desserts</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- APP CTA -->
+      <section class="app-cta" aria-label="Télécharger l'application">
+        <div class="container app-cta-inner">
+          <div class="app-cta-copy">
+            <h2>Prends une longueur d’avance !</h2>
+            <p>Commande sur l’app</p>
+            <div class="store-badges">
+              <a href="#"><img src="https://web.pouletrouge.ca/wp-content/uploads/2024/04/AVAILABLE-ON-THE-APP-STORE-BADGE.svg" alt="Download on the App Store"></a>
+              <a href="#"><img src="https://web.pouletrouge.ca/wp-content/uploads/2024/04/AVAILABLE-ON-THE-GOOGLE-PLAY-BADGE.svg" alt="Get it on Google Play"></a>
+            </div>
+          </div>
+          <div class="app-cta-media">
+            <img src="https://images.unsplash.com/photo-1583573636253-53a1cb3a0139?q=80&w=800&auto=format&fit=crop" alt="Phone with app" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <a class="brand" href="#">
+            <span class="brand-mark" aria-hidden="true">PX</span>
+            <span class="brand-name">Proteine Express</span>
+          </a>
+          <p class="copyright">© <span id="year"></span> Proteine Express</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="about">À propos de nous</h4>
+          <ul>
+            <li><a href="#community" data-i18n="community">Communauté</a></li>
+            <li><a href="#loyalty" data-i18n="loyalty">Programme loyauté</a></li>
+            <li><a href="#giftcard" data-i18n="giftcard">Carte-cadeau</a></li>
+            <li><a href="#franchise" data-i18n="franchise">Devenir franchisé</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="careers">Carrières</h4>
+          <ul>
+            <li><a href="#jobs-resto" data-i18n="jobsResto">Emploi en restaurant</a></li>
+            <li><a href="#newsletter" data-i18n="newsletter">Infolettre</a></li>
+            <li><a href="#jobs-hq" data-i18n="jobsHq">Emploi au siège social</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="support">Support</h4>
+          <ul>
+            <li><a href="#faq" data-i18n="faq">Foire aux questions</a></li>
+            <li><a href="#service" data-i18n="customerService">Service client</a></li>
+            <li><a href="#privacy" data-i18n="privacy">Politique de confidentialité</a></li>
+            <li><a href="#cookies" data-i18n="cookiePolicy">Politique d’utilisation des cookies</a></li>
+            <li><a href="#terms" data-i18n="terms">Conditions d’utilisation</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" role="dialog" aria-live="polite" aria-modal="false" aria-label="Cookies">
+      <div class="container cookie-inner">
+        <p class="cookie-text" data-i18n="cookieMsg">Nous utilisons des cookies pour offrir la meilleure expérience sur notre site.</p>
+        <div class="cookie-actions">
+          <button class="btn btn--ghost" id="cookie-settings" data-i18n="cookieSettings">Paramètres des cookies</button>
+          <button class="btn btn--primary" id="cookie-accept" data-i18n="acceptAll">Tout accepter</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cookie Settings Modal -->
+    <div class="modal" id="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-title" hidden>
+      <div class="modal-backdrop"></div>
+      <div class="modal-card" role="document">
+        <header class="modal-header">
+          <h3 id="cookie-title" data-i18n="cookieSettings">Paramètres des cookies</h3>
+          <button class="modal-close" id="cookie-close" aria-label="Close">×</button>
+        </header>
+        <div class="modal-body">
+          <div class="cookie-group">
+            <div class="cookie-row">
+              <div>
+                <strong data-i18n="essential">Cookies essentiels</strong>
+                <p class="muted" data-i18n="essentialDesc">Toujours activés. Indispensables au bon fonctionnement du site.</p>
+              </div>
+              <div class="switch disabled" aria-disabled="true"><span data-i18n="alwaysOn">Toujours activés</span></div>
+            </div>
+            <div class="cookie-row">
+              <div>
+                <strong data-i18n="analytics">Cookies d’analyse</strong>
+                <p class="muted" data-i18n="analyticsDesc">Nous aident à comprendre l’utilisation du site.</p>
+              </div>
+              <label class="switch"><input type="checkbox" id="ck-analytics" /><span class="slider"></span></label>
+            </div>
+            <div class="cookie-row">
+              <div>
+                <strong data-i18n="ads">Cookies publicitaires</strong>
+                <p class="muted" data-i18n="adsDesc">Permettent des publicités plus pertinentes.</p>
+              </div>
+              <label class="switch"><input type="checkbox" id="ck-ads" /><span class="slider"></span></label>
+            </div>
+          </div>
+        </div>
+        <footer class="modal-footer">
+          <button class="btn btn--primary" id="cookie-confirm" data-i18n="confirm">Confirmer</button>
+        </footer>
+      </div>
+    </div>
+
+    <noscript><div class="noscript">JavaScript est désactivé.</div></noscript>
+    <script defer src="./script.js"></script>
+  </body>
+  </html>
+
+
